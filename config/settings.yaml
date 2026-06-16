@@ -1,0 +1,18 @@
+voice:
+  default_voice: "女声-活力"
+  provider: "edge-tts"
+
+video:
+  resolution: "1080x1920"  # 竖屏
+  fps: 30
+  max_duration: 60  # 单镜头最大秒数
+
+digital_human:
+  provider: "d-id"
+  enabled: true
+  timeout_seconds: 300
+
+pipeline:
+  batch_size: 5  # 每批处理数量
+  retry_count: 3
+  timeout: 120  # 单个请求超时秒数
